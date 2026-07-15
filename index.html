@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Silpa M S — Site Reliability Engineer specializing in observability, monitoring, incident response, and infrastructure automation on AWS." />
+  <meta name="theme-color" content="#0a0e17" />
+  <meta name="author" content="Silpa M S" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="Silpa M S — Site Reliability Engineer" />
+  <meta property="og:description" content="SRE focused on observability, incident response, and reliability at scale — Datadog, Splunk, AWS, Terraform." />
+  <meta property="og:type" content="website" />
+
+  <title>Silpa M S — Site Reliability Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+  <!-- Animated background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">
+      <span class="logo-mark">Silpa</span>
+      <span class="logo-dot"></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="assets/silpa_ms_sre_resume.pdf" class="btn btn-ghost btn-sm resume-link" target="_blank" rel="noopener">Résumé</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">
+        <span class="status-dot"></span> Open to SRE · Observability · Platform Reliability roles
+      </p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="grad-text">Silpa</span>.
+      </h1>
+      <h2 class="hero-subtitle">
+        <span class="type-prefix">I keep systems</span>
+        <span class="typed" id="typed"></span>
+      </h2>
+      <p class="hero-desc">
+        Site Reliability Engineer with 5+ years keeping systems up, fast, and
+        predictable — even when things go wrong. I build deep observability with
+        Datadog &amp; Splunk, lead incident response, and automate infrastructure
+        with Python, Bash &amp; Terraform.
+      </p>
+      <div class="hero-cta">
+        <a href="#experience" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/silpa-m-s-924739220/" target="_blank" rel="noopener" title="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/Chippu123" target="_blank" rel="noopener" title="GitHub">GitHub</a>
+        <a href="mailto:silpasivadas302@gmail.com" title="Email">Email</a>
+      </div>
+    </div>
+
+    <!-- Live "status panel" flavor element -->
+    <div class="status-panel" aria-hidden="true">
+      <div class="sp-head">
+        <span class="sp-dots"><i></i><i></i><i></i></span>
+        <span class="sp-title">reliability-status.sh</span>
+      </div>
+      <div class="sp-body">
+        <p><span class="sp-key">monitors</span> <span class="sp-val">200+</span></p>
+        <p><span class="sp-key">dashboards</span> <span class="sp-val">50+ (~400 panels)</span></p>
+        <p><span class="sp-key">stack</span> <span class="sp-val ok">Datadog · Splunk</span></p>
+        <p><span class="sp-key">mean_time_to_detect</span> <span class="sp-val ok">↓ reduced</span></p>
+        <p><span class="sp-key">on_call</span> <span class="sp-val warn">ready ☕</span></p>
+        <div class="sp-bar"><span></span></div>
+        <p class="sp-note">all systems operational</p>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">About me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo">
+        <!-- Replace with a real photo: save it as assets/photo.jpg -->
+        <div class="photo-frame">
+          <img src="assets/photo.jpg" alt="Portrait of Silpa M S"
+               onerror="this.style.display='none';this.parentElement.classList.add('no-photo')" />
+          <div class="photo-placeholder">Add a photo →<br /><code>assets/photo.jpg</code></div>
+        </div>
+        <p class="about-loc">📍 Bengaluru, Karnataka, India</p>
+      </div>
+      <div class="about-text">
+        <p>
+          I'm a Site Reliability Engineer focused on keeping systems <strong>up, fast,
+          and predictable</strong> — even when things go wrong. Over the past
+          <strong>5+ years</strong> at Cognizant, I've worked across monitoring, incident
+          response, and infrastructure automation, helping teams catch issues earlier and
+          recover from them faster.
+        </p>
+        <p>
+          I build observability into systems using <strong>Datadog, Splunk, Grafana,
+          ThousandEyes, and CloudWatch</strong>, lead incident response when things break, and make sure
+          every incident ends with a clear post-mortem and a fix that prevents it from
+          happening again. On the automation side, I use <strong>Python, Bash, and
+          Terraform</strong> to cut down manual toil and keep infrastructure consistent
+          and scalable.
+        </p>
+        <p>
+          Currently looking for <strong>SRE, Observability, or Platform Reliability</strong>
+          roles where I can keep building on incident response, automation, and reliability
+          at scale.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num" data-target="5" data-suffix="+">0</span><span class="stat-label">Years experience</span></div>
+          <div class="stat"><span class="stat-num" data-target="200" data-suffix="+">0</span><span class="stat-label">Monitors built</span></div>
+          <div class="stat"><span class="stat-num" data-target="50" data-suffix="+">0</span><span class="stat-label">Dashboards</span></div>
+          <div class="stat"><span class="stat-num" data-target="8" data-suffix="">0</span><span class="stat-label">Certifications</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Skills &amp; tools</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>📊 Observability &amp; Monitoring</h3>
+        <ul class="chips">
+          <li>Datadog</li><li>Splunk</li><li>Grafana</li><li>ThousandEyes</li><li>CloudWatch</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>🔥 Incident &amp; Reliability</h3>
+        <ul class="chips">
+          <li>Incident Management</li><li>PagerDuty</li><li>Root Cause Analysis</li><li>Post-mortems</li><li>Disaster Recovery</li><li>Reliability Engineering</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>☁️ AWS &amp; Cloud</h3>
+        <ul class="chips">
+          <li>EC2</li><li>RDS</li><li>Lambda</li><li>SSM</li><li>CloudFormation</li><li>DynamoDB</li><li>CloudTrail</li><li>Elastic Beanstalk</li><li>Azure</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>⚙️ Automation &amp; IaC</h3>
+        <ul class="chips">
+          <li>Terraform</li><li>Infrastructure as Code</li><li>AWS SSM</li><li>CI/CD</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>💻 Languages &amp; Scripting</h3>
+        <ul class="chips">
+          <li>Python</li><li>Bash</li><li>Shell Scripting</li><li>SQL</li><li>MySQL</li><li>Regex</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>🐧 Systems, Containers &amp; Networking</h3>
+        <ul class="chips">
+          <li>Linux</li><li>Docker</li><li>Kubernetes</li><li>DNS</li><li>TCP/IP</li><li>Git</li><li>GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">Dec 2023 — Present</span>
+          <h3>Site Reliability Engineer <span class="tl-role">(Software Engineer)</span></h3>
+          <p class="tl-company">Cognizant · Bengaluru · Hybrid</p>
+          <ul>
+            <li>Scaled observability coverage to <strong>200+ monitors</strong> and <strong>50+ dashboards (~400 panels)</strong> across Splunk and Datadog after promotion, supporting availability and performance monitoring for multiple applications.</li>
+            <li>Led disaster recovery efforts, ensuring application recovery and business continuity during critical incidents.</li>
+            <li>Expanded Terraform-managed infrastructure to support growing monitoring and alerting needs at scale.</li>
+            <li>Extended AWS-based automation using SSM, Lambda, Elastic Beanstalk, CloudFormation, DynamoDB, and CloudTrail.</li>
+            <li>Built end-to-end Datadog monitoring setups, including notebooks and advanced parsing, to speed up detection and root-cause analysis.</li>
+            <li>Served as the primary point of coordination between clients and internal teams, aligning reliability work with business priorities.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="tl-date">Oct 2021 — Dec 2023</span>
+          <h3>Site Reliability Engineer <span class="tl-role">(Jr Software Engineer)</span></h3>
+          <p class="tl-company">Cognizant</p>
+          <ul>
+            <li>Built and maintained Datadog and Splunk monitors and dashboards to track application availability and performance across multiple services.</li>
+            <li>Developed log parsing workflows using advanced regex in Splunk to extract actionable insights from high-volume logs.</li>
+            <li>Wrote automation scripts using AWS SSM to streamline routine operations and reduce manual intervention.</li>
+            <li>Used Terraform to provision and manage monitoring infrastructure with consistent, repeatable setups.</li>
+            <li>Configured monitoring and alerting for core AWS services (EC2, CloudWatch, RDS) to improve infrastructure visibility.</li>
+            <li>Wrote and optimized SQL queries for cross-application availability checks, and validated business-critical flows post-deployment.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CREDENTIALS (Certs + Education) ===== -->
+  <section class="section" id="credentials">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Certifications &amp; education</h2>
+    </div>
+    <div class="cred-grid">
+      <div class="cred-col">
+        <h3 class="cred-heading">🏅 Certifications</h3>
+        <ul class="cert-list">
+          <li><span class="cert-badge aws">AWS</span> <div><strong>Solutions Architect – Associate</strong><span>Amazon Web Services · Jul 2023</span></div></li>
+          <li><span class="cert-badge aws">AWS</span> <div><strong>Developer – Associate</strong><span>Amazon Web Services · Aug 2023</span></div></li>
+          <li><span class="cert-badge aws">AWS</span> <div><strong>Cloud Practitioner</strong><span>Amazon Web Services · Dec 2022</span></div></li>
+          <li><span class="cert-badge aws">AWS</span> <div><strong>Educate: Intro to Cloud 101</strong><span>Amazon Web Services · Jun 2024</span></div></li>
+          <li><span class="cert-badge az">AZ</span> <div><strong>Azure Fundamentals</strong><span>Microsoft · May 2023</span></div></li>
+          <li><span class="cert-badge az">AZ</span> <div><strong>Azure Data Fundamentals</strong><span>Microsoft · Jun 2023</span></div></li>
+          <li><span class="cert-badge dd">DD</span> <div><strong>Introduction to Dashboards</strong><span>Datadog · Jun 2024</span></div></li>
+          <li><span class="cert-badge dd">DD</span> <div><strong>Introduction to Log Management</strong><span>Datadog · Jun 2024</span></div></li>
+        </ul>
+      </div>
+      <div class="cred-col">
+        <h3 class="cred-heading">🎓 Education</h3>
+        <ul class="edu-list">
+          <li>
+            <strong>B.Tech, Computer Science</strong>
+            <span>Nehru College of Engineering &amp; Research Centre, Pambady</span>
+            <span class="edu-meta">2017 — 2021 · CGPA 8.04</span>
+          </li>
+          <li>
+            <strong>Higher Secondary, Science</strong>
+            <span>G.H.S.S Pazhayannur</span>
+            <span class="edu-meta">2015 — 2017 · 86.6%</span>
+          </li>
+        </ul>
+        <h3 class="cred-heading" style="margin-top:28px;">🗣️ Languages</h3>
+        <ul class="chips lang-chips">
+          <li>English</li><li>Hindi</li><li>Malayalam</li><li>Tamil</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="section-head center">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Let's connect</h2>
+    </div>
+    <p class="contact-lead">
+      Have an interesting reliability challenge, an SRE / observability role, or just want
+      to talk incident post-mortems? My inbox is always open.
+    </p>
+    <a href="mailto:silpasivadas302@gmail.com" class="btn btn-primary btn-lg">Say hello 👋</a>
+    <div class="contact-socials">
+      <a href="https://www.linkedin.com/in/silpa-m-s-924739220/" target="_blank" rel="noopener">LinkedIn</a>
+      <span>·</span>
+      <a href="https://github.com/Chippu123" target="_blank" rel="noopener">GitHub</a>
+      <span>·</span>
+      <a href="mailto:silpasivadas302@gmail.com">Email</a>
+      <span class="resume-sep">·</span>
+      <a href="assets/silpa_ms_sre_resume.pdf" target="_blank" rel="noopener" class="resume-link">Résumé</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Silpa M S · Site Reliability Engineer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
