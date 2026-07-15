@@ -1,5 +1,7 @@
 # Silpa M S — Portfolio
 
+🔗 **Live site → https://silpams98.github.io**
+
 A modern, dark + neon single-page portfolio for a Site Reliability Engineer.
 Pure HTML/CSS/JS — no build step, no dependencies. Just static files.
 
